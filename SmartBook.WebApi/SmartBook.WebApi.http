@@ -1,0 +1,6 @@
+@SmartBook.WebApi_HostAddress = http://localhost:5116
+
+GET {{SmartBook.WebApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
